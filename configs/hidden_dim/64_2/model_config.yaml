@@ -1,0 +1,7 @@
+layers:
+  cnn_out_channels: 8
+  cnn_kernel_size: 5
+  lstm_hidden_dim: 64
+  lstm_layers: 2
+  fc_hidden_dim: 64
+  dropout_rate: 0.5

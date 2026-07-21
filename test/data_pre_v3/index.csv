@@ -1,0 +1,8 @@
+transcript_id,transcript_position,gound_truth_ratio,start,end,n_reads
+t00060683_mature-tRNA-Thr-TGT_CCA_end,82,0,51,2807,10
+t00060683_mature-tRNA-Thr-TGT_CCA_end,95,0,2807,6337,13
+t00060683_mature-tRNA-Thr-TGT_CCA_end,97,0,6337,9618,12
+t00060683_mature-tRNA-Thr-TGT_CCA_end,103,0,9618,12904,12
+t00060683_mature-tRNA-Thr-TGT_CCA_end,104,0,12904,16179,12
+t00060683_mature-tRNA-Thr-TGT_CCA_end,106,1,16179,19724,13
+t00060683_mature-tRNA-Thr-TGT_CCA_end,107,0,19724,23265,13

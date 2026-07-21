@@ -1,0 +1,22 @@
+# Data Configuration
+data:
+  max_reads: 128
+  
+# Data Preprocessing Logic
+preprocess:
+  feature_dim: 8
+  kmer_size: 5
+  adapter_head: 70
+  adapter_tail: 83
+
+# Universal Training Hyperparameters
+train:
+  batch_size: 64
+  learning_rate: 0.0001
+  min_lr: 0.00001
+  warmup_epochs: 5
+  epochs: 100
+  pos_weight: 1.0
+  random_seed: 42
+  device: "cuda:0"      
+  early_stop_patience: 10

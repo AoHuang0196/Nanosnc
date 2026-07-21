@@ -1,0 +1,27 @@
+# Python compilation cache
+__pycache__/
+*.py[cod]
+*~
+
+# Execution logs
+logs/
+*.log
+
+# Massive datasets and intermediate features
+data_preparation/
+
+# Heavy prediction probability results
+results/predict/
+
+# Deprecated code
+core/old/
+
+# Checkpoints: Ignore everything except the single best model for reproduction
+checkpoints/
+!checkpoints/
+checkpoints/*
+!checkpoints/learning_rate/
+checkpoints/learning_rate/*
+!checkpoints/learning_rate/0.0001/
+checkpoints/learning_rate/0.0001/*
+!checkpoints/learning_rate/0.0001/best_auprc_model.pt
